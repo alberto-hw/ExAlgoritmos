@@ -1,0 +1,14 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    float media[5][3];
+    string nomes[5][1];
+    
+    for (i = 0; i < 5; i++) {
+        cout << "Digite o nome do aluno " << i << ": ";
+        cin >> nomes[i][1];
+        cout << "Digite as três notas de " << nomes[i][1] << ": ";
+        cin >> media[i][1] >> media[i][2] >> media[i][3] >> endl;
+    }
+}
